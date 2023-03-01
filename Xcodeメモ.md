@@ -12,3 +12,6 @@
 ### SDKのパス
 `/Application/Xcode.app/contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX13.1.sdk`
 + SDKのバージョンは変わる
+
+### プロジェクトファイルがあるディレクトリのパス変数
++ /$(SRCROOT)
